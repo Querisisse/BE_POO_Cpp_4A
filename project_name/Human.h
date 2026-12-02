@@ -15,13 +15,16 @@ using namespace std;
 class Human
 {
     public :
+
+        Human();
+        
         virtual void hit();
 
         virtual void stand();
 
-        list<Carte> get_personal_deck ();
+        list<Carte> get_personal_deck();
 
-        void add_to_personal_deck (Carte card);
+        void add_to_personal_deck(Carte* card);
 
 
 };

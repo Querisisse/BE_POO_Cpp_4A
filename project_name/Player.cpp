@@ -2,17 +2,17 @@
 #include <iostream>
 using namespace std;
 #include <string>
+#include "Carte.h"
+#include "Human.h"
 
-class Carte;
-class Human;
 
 class Player : public Human {
     private :
         int money;
         int mise_actu; //mise actuelle
     public :
-        void hit(){
-           add_to_personal_deck();
+        void hit(Carte* card){
+           add_to_personal_deck(card);
 
         };
         void stand(){
@@ -37,7 +37,7 @@ class Player : public Human {
 
         
 
-}
+};
 
 
 
