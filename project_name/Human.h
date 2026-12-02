@@ -3,8 +3,8 @@
  * @author <CUREA Alexandru>
  * @brief Fichier header de la classe human
  *********************************************************************/
-#ifndef APPLICATION_H_
-#define APPLICATION_H_
+#ifndef HUMAN_H_
+#define HUMAN_H_
 
 #include <list>
 #include <iostream>
@@ -28,5 +28,5 @@ class Human
 
 #endif
 
-// compile : g++ -Wall -Wextra tp1.cpp -o tp1
+// compile : g++ -Wall -Wextra tp1.cpp
 // run : ./tp1
