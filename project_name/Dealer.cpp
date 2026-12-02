@@ -1,23 +1,28 @@
+/*********************************************************************
+ * @file Dealer.cpp
+ * @author <CUREA Alexandru>
+ * @brief Fichier source de la classe dealer héritée de Human
+ *********************************************************************/
 #include <list>
 #include <iostream>
 using namespace std;
 #include <string>
+#include "Carte.h"
+#include "Human.h"
 
-class Carte;
-class Human;
 
 class Dealer : public Human {
     public :
-        void hit(){
-           add_to_personal_deck();
+        void hit(Carte* card){
+           add_to_personal_deck(card);
 
         }
         void stand(){
             ;
         }
-        void gameplay(int score){
+        void gameplay(int score,Carte* card){
             if (score<17){
-                hit();
+                hit(card);
             }
             else{
                 stand();
@@ -26,7 +31,7 @@ class Dealer : public Human {
 
         
 
-}
+};
 
 
 
