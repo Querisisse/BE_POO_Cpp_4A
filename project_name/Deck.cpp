@@ -2,15 +2,18 @@
 #include <iostream>
 #include <string>
 #include "Carte.h"
+#include "Nombre.h"
 
 class Deck {
   private:
     vector<Carte*> global_deck; 
   public :
     Deck(){
-      for (int i=2;i<11;i++){
-        //global_deck.push_back()
-        ;
+      for (char i=2;i<11;i++){
+        Nombre* new_number(i);
+        for (char j=0;j<4;j++){
+          global_deck.push_back(new_number);
+        }
       }
     }
 
