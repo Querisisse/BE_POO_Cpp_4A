@@ -7,5 +7,5 @@ class Carte {
   private :
     char Valeur;
   public :
-    virtual int getValue()=0;
+    virtual char getValue()=0;
 };
